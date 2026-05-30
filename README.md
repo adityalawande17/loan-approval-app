@@ -4,12 +4,10 @@ A full-stack loan application management system built with Node.js + Express, Re
 
 ## 🌐 Live URLs
 
-| Service  | URL                             |
-| -------- | ------------------------------- |
-| Frontend | `https://YOUR_APP.vercel.app`   |
-| Backend  | `https://YOUR_APP.onrender.com` |
-
-> **Replace the placeholders above with your actual deployed URLs after deployment.**
+| Service  | URL                                           |
+| -------- | --------------------------------------------- |
+| Frontend | `https://loan-approval-app-iota.vercel.app`   |
+| Backend  | `https://loan-approval-app-fmqn.onrender.com` |
 
 ---
 
